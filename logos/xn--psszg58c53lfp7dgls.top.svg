@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="2616.1802"
+   height="1749.1146"
+   viewBox="0 0 2616.1802 1749.1146"
+   version="1.1"
+   id="svg3"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title1">Cat infinity icon, contour-traced and refined in Inkscape</title>
+  <defs
+     id="defs3">
+    <linearGradient
+       id="brand"
+       x1="716"
+       y1="2048"
+       x2="3380"
+       y2="2048"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-23.76243,-23.547547)">
+      <stop
+         stop-color="#2786f3"
+         id="stop1" />
+      <stop
+         offset=".5"
+         stop-color="#817ced"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#e36bd8"
+         id="stop3" />
+    </linearGradient>
+  </defs>
+  <path
+     id="path1"
+     style="fill:url(#brand)"
+     d="m 2081.5895,604.23839 c -90.7752,-15.10021 -201.7634,-12.42782 -348.818,50.98231 -270.138,147.10996 -382.5603,394.0833 -555.1859,608.3887 C 1070.9636,1393.1119 959.52871,1541.7869 800,1600.9961 v -1.3633 c -54.66611,22.0392 -113.05842,33.367 -172,33.3672 -100.38744,2e-4 -198.0191,-32.8391 -278,-93.5078 v 0.5058 c -47.47574,-33.7952 -81.20863,-77.4328 -114.95571,-124.4188 -57.66085,-93.7239 -96.10639,-256.5509 -38.43915,-398.4876 13.25574,-113.07878 19.23385,-164.51746 61.05863,-284.18236 0,0 -19.48572,17.56528 -50.78558,50.10987 C 38.845367,962.48179 35.463033,1187.3057 81.768788,1354.1083 137.04321,1510.0651 220.54494,1593.1191 350,1676.8359 v -0.5058 c 85.11615,47.0114 180.76404,71.67 278,71.6699 58.33694,0 116.33419,-8.8777 172,-26.3281 v -0.1114 c 97.50825,-30.6443 188.65926,-84.7639 264.9746,-151.7207 247.1958,-209.3359 389.0486,-525.2221 622.7149,-747.00149 151.3008,-120.77407 328.2301,-134.26665 459.9542,-78.94978 162.9424,109.17428 195.629,297.57577 133.7743,464.93377 -49.6494,147.8796 -214.1574,255.4217 -369.6055,213.5918 -169.4225,-39.7787 -282.6839,-185.2104 -388.5977,-312.584 -25.7296,29.9742 -45.0298,51.1051 -70.4765,79.623 32.1922,46.4829 74.1691,90.2994 111.8203,134.1875 116.5205,130.6936 283.5038,243.6616 466.541,218.8535 209.6308,-22.724 375.7473,-214.4939 387.9024,-421.791 1.9286,-53.8784 -0.8241,-73.1569 -5.8155,-122.84431 21.9459,59.72801 39.5007,103.92021 33.7412,198.49331 -3.042,122.1872 -58.9844,213.4951 -91.3665,252.3111 -104.8781,124.5216 -238.8701,201.2869 -434.1198,179.7587 -217.6722,-33.6115 -380.3796,-205.896 -513.4915,-368.6701 -25.0101,30.8042 -45.1459,53.6249 -70.2116,81.7013 47.4862,66.5049 107.0875,126.4625 165.6797,184.3907 132.8909,127.8876 306.6034,226.749 495.8203,223.1093 49.4484,-1.4013 98.2493,-9.2461 146,-22 250.5635,-74.0244 415.5806,-302.7751 417.2436,-556.809 -12.3688,-282.13678 -158.8381,-407.85099 -269.6053,-484.77593 -50.6079,-31.73502 -140.1803,-69.30133 -211.2871,-81.12978 z" />
+  <path
+     style="fill:url(#brand)"
+     d="M 613.09483,1531.2829 C 423.58609,1524.767 307.32922,1412.926 259.44758,1276.3945 c -70.92275,-231.0231 8.35376,-419.80544 52.61957,-578.03993 81.1101,-206.4592 151.51432,-387.86212 248.51102,-596.05232 26.2302,-70.891597 110.4327,-130.625597 184.0301,-88.053397 102.0991,56.7247 172.8636,155.224797 243.6293,245.703597 206.96633,-65.9393 432.97173,-65.2485 640.00003,0 73.9726,-94.3733 148.0396,-199.408397 258.8112,-252.351497 80.695,-31.4142 151.1451,42.5756 176.5702,112.453697 52.37,132.2797 116.9953,263.1751 169.6186,392.8978 -37.4685,-12.7194 -77.4729,-14.3557 -115.5,-22.5 -57.037,-124.8228 -103.5071,-254.8475 -168,-376 -27.7565,-41.281397 -67.0993,9.6722 -92.5,27.5 -72.7984,70.4548 -130.8994,153.6693 -192,234 -227.3709,-89.3536 -486.6022,-88.9327 -714.00003,0 -76.6058,-97.2097 -143.6123,-209.9776 -251.1654,-275.9352 -39.9285,-5.818597 -49.2078,51.7369 -66.3346,78.4352 -113.4438,280.8811 -248.71636,495.60323 -290.1436,832.47555 -9.08384,261.7588 77.00118,351.0308 226.10622,405.1127 206.33889,28.2443 286.67518,-43.0705 384.13958,-148.6904 185.26223,-186.5397 314.24733,-426.36815 528.62493,-584.43525 109.098,-82.1726 236.9509,-146.0349 373.2729,-163.4626 -237.9471,96.4347 -407.2933,299.1373 -559.533,497.60375 -133.3016,172.3206 -234.0981,343.9336 -428.57058,453.5593 -103.35857,65.5509 -188.40547,62.9562 -254.53919,60.6674 z"
+     id="mark-contours" />
+  <path
+     id="test-outer"
+     style="display:inline;fill:#2786f3;stroke:none"
+     d="m 632.4865,599.04737 c -41.59347,10e-5 -85.10589,4.99018 -137.92563,12.7941 L 441.50032,751.53452 C 500.756,721.07684 569.33847,711.55566 630.41733,711.55601 812.97558,721.90193 1014.3868,815.13693 1073.2683,1065.945 l 89.2931,-106.05824 C 1066.2432,721.84438 836.64175,594.90955 632.4865,599.04737 Z" />
+  <circle
+     id="grid-left-outer"
+     cx="628"
+     cy="1173"
+     r="575"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="grid-left-inner"
+     cx="628"
+     cy="1173"
+     r="460"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="grid-right-outer"
+     cx="1988"
+     cy="1173"
+     r="575"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="grid-right-inner"
+     cx="1988"
+     cy="1173"
+     r="460"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="crown-outer-construction"
+     cx="1308"
+     cy="1288"
+     r="1078"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="crown-inner-construction"
+     cx="1308"
+     cy="1288"
+     r="981"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 84,0 V 1749"
+     id="grid-v-0" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 220,0 V 1749"
+     id="grid-v-1" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 356,0 V 1749"
+     id="grid-v-2" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 492,0 V 1749"
+     id="grid-v-3" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 628,0 V 1749"
+     id="grid-v-4" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 764,0 V 1749"
+     id="grid-v-5" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 900,0 V 1749"
+     id="grid-v-6" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1036,0 V 1749"
+     id="grid-v-7" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1172,0 V 1749"
+     id="grid-v-8" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1308,0 V 1749"
+     id="grid-v-9" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1444,0 V 1749"
+     id="grid-v-10" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1580,0 V 1749"
+     id="grid-v-11" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1716,0 V 1749"
+     id="grid-v-12" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1852,0 V 1749"
+     id="grid-v-13" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 1988,0 V 1749"
+     id="grid-v-14" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 2124,0 V 1749"
+     id="grid-v-15" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 2260,0 V 1749"
+     id="grid-v-16" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 2396,0 V 1749"
+     id="grid-v-17" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 2532,0 V 1749"
+     id="grid-v-18" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,85 H 2616"
+     id="grid-h-0" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,221 H 2616"
+     id="grid-h-1" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,357 H 2616"
+     id="grid-h-2" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,493 H 2616"
+     id="grid-h-3" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,629 H 2616"
+     id="grid-h-4" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,765 H 248.30115 2616"
+     id="grid-h-5" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,901 H 2616"
+     id="grid-h-6" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,1037 H 2616"
+     id="grid-h-7" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,1173 H 2616"
+     id="grid-h-8" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,1309 H 2616"
+     id="grid-h-9" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,1445 H 2616"
+     id="grid-h-10" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,1581 H 2616"
+     id="grid-h-11" />
+  <path
+     style="display:none;fill:none;stroke:#008b8b;stroke-width:2;stroke-opacity:0.35"
+     d="M 0,1717 H 2616"
+     id="grid-h-12" />
+  <circle
+     id="ear-left-guide"
+     cx="691"
+     cy="109"
+     r="109"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="ear-right-guide"
+     cx="1925"
+     cy="109"
+     r="109"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="left-centreline-circle"
+     cx="628"
+     cy="1173"
+     r="517.5"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <circle
+     id="right-centreline-circle"
+     cx="1988"
+     cy="1173"
+     r="517.5"
+     style="display:none;fill:none;stroke:#e52e32;stroke-width:3;stroke-opacity:0.8" />
+  <path
+     style="display:none;fill:none;stroke:#d52222;stroke-width:5;stroke-opacity:1"
+     d="M 1021.8327,1508.7112 1594.1673,837.2888"
+     id="inner-common-tangent" />
+  <path
+     style="display:none;fill:none;stroke:#05a65a;stroke-width:7;stroke-opacity:1"
+     d="M 950,1589.263 A 1637.978,1637.978 0 0 0 1291.7847,1237.8126 4835.523,4835.523 0 0 1 1650,794.996"
+     id="biarc-center-guide" />
+  <circle
+     id="biarc-circle-first"
+     cx="-40.144798"
+     cy="284.4314"
+     r="1637.978"
+     style="display:none;fill:none;stroke:#05a65a;stroke-width:2;stroke-opacity:0.65" />
+  <circle
+     id="biarc-circle-second"
+     cx="5223.8125"
+     cy="4052.3171"
+     r="4835.5229"
+     style="display:none;fill:none;stroke:#05a65a;stroke-width:2;stroke-opacity:0.65" />
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Cat infinity icon, contour-traced and refined in Inkscape</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
