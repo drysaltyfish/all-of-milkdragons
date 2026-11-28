@@ -19,6 +19,10 @@
     "aspect": 7.529,
     "tone": "light"
   },
+  "logos/home.lut.edu.cn.svg": {
+    "aspect": 1.0,
+    "tone": "dark"
+  },
   "logos/m.bilibili.com.png": {
     "aspect": 2.222,
     "tone": "dark"
@@ -311,9 +315,9 @@
     "aspect": 0.859,
     "tone": "light"
   },
-  "logos/www.jlu.edu.cn.png": {
-    "aspect": 3.583,
-    "tone": "light"
+  "logos/www.jlu.edu.cn.jpg": {
+    "aspect": 3.174,
+    "tone": "dark"
   },
   "logos/www.jnu.edu.cn.svg": {
     "aspect": 3.117,
@@ -340,7 +344,7 @@
     "tone": "light"
   },
   "logos/www.lzjtu.edu.cn.png": {
-    "aspect": 4.018,
+    "aspect": 3.983,
     "tone": "light"
   },
   "logos/www.nankai.edu.cn.png": {
@@ -356,7 +360,7 @@
     "tone": "light"
   },
   "logos/www.nchu.edu.cn.png": {
-    "aspect": 4.066,
+    "aspect": 4.067,
     "tone": "light"
   },
   "logos/www.ncut.edu.cn.png": {
@@ -388,7 +392,7 @@
     "tone": "light"
   },
   "logos/www.njtech.edu.cn.png": {
-    "aspect": 2.935,
+    "aspect": 3.035,
     "tone": "dark"
   },
   "logos/www.njuit.edu.cn.svg": {
@@ -487,6 +491,10 @@
     "aspect": 4.948,
     "tone": "light"
   },
+  "logos/www.suet.edu.cn.jpg": {
+    "aspect": 1.775,
+    "tone": "dark"
+  },
   "logos/www.sustech.edu.cn.png": {
     "aspect": 3.791,
     "tone": "light"
@@ -532,8 +540,8 @@
     "tone": "light"
   },
   "logos/www.tongji.edu.cn.png": {
-    "aspect": 1.0,
-    "tone": "dark"
+    "aspect": 3.0,
+    "tone": "light"
   },
   "logos/www.tyut.edu.cn.png": {
     "aspect": 3.831,
@@ -556,7 +564,7 @@
     "tone": "dark"
   },
   "logos/www.wnu.edu.cn.png": {
-    "aspect": 4.688,
+    "aspect": 4.565,
     "tone": "dark"
   },
   "logos/www.wust.edu.cn.png": {
@@ -564,7 +572,7 @@
     "tone": "light"
   },
   "logos/www.wzu.edu.cn.png": {
-    "aspect": 3.85,
+    "aspect": 3.825,
     "tone": "light"
   },
   "logos/www.xatu.edu.cn.png": {
@@ -642,10 +650,6 @@
   "logos/xn--djry4l0gz4e7y6gfld.com.png": {
     "aspect": 1.0,
     "tone": "light"
-  },
-  "logos/xn--psszg58c53lfp7dgls.top.svg": {
-    "aspect": 1.496,
-    "tone": "dark"
   },
   "logos/xn--vcs43c0gz4e7y6g0lt.top.png": {
     "aspect": 1.0,
