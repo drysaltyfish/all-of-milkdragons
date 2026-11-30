@@ -151,9 +151,13 @@
     "aspect": 5.818,
     "tone": "light"
   },
+  "logos/www.dgut.edu.cn.png": {
+    "aspect": 4.371,
+    "tone": "dark"
+  },
   "logos/www.dhu.edu.cn.png": {
-    "aspect": 3.338,
-    "tone": "light"
+    "aspect": 1.0,
+    "tone": "dark"
   },
   "logos/www.djtu.edu.cn.png": {
     "aspect": 4.456,
@@ -205,6 +209,10 @@
   },
   "logos/www.gdut.edu.cn.png": {
     "aspect": 4.384,
+    "tone": "dark"
+  },
+  "logos/www.guet.edu.cn.svg": {
+    "aspect": 6.139,
     "tone": "dark"
   },
   "logos/www.gxmu.edu.cn.png": {
@@ -272,7 +280,7 @@
     "tone": "light"
   },
   "logos/www.hnu.edu.cn.png": {
-    "aspect": 3.206,
+    "aspect": 3.256,
     "tone": "light"
   },
   "logos/www.hnust.edu.cn.svg": {
@@ -282,6 +290,10 @@
   "logos/www.hrbust.edu.cn.png": {
     "aspect": 5.267,
     "tone": "light"
+  },
+  "logos/www.huznu.edu.cn.png": {
+    "aspect": 4.776,
+    "tone": "dark"
   },
   "logos/www.imust.edu.cn.png": {
     "aspect": 3.321,
@@ -303,9 +315,9 @@
     "aspect": 0.859,
     "tone": "light"
   },
-  "logos/www.jlu.edu.cn.jpg": {
-    "aspect": 3.174,
-    "tone": "dark"
+  "logos/www.jlu.edu.cn.png": {
+    "aspect": 3.583,
+    "tone": "light"
   },
   "logos/www.jnu.edu.cn.svg": {
     "aspect": 3.117,
@@ -348,7 +360,7 @@
     "tone": "light"
   },
   "logos/www.nchu.edu.cn.png": {
-    "aspect": 4.066,
+    "aspect": 4.067,
     "tone": "light"
   },
   "logos/www.ncut.edu.cn.png": {
@@ -368,7 +380,7 @@
     "tone": "light"
   },
   "logos/www.neuq.edu.cn.png": {
-    "aspect": 5.338,
+    "aspect": 5.375,
     "tone": "light"
   },
   "logos/www.neusoft.edu.cn.png": {
@@ -380,7 +392,7 @@
     "tone": "light"
   },
   "logos/www.njtech.edu.cn.png": {
-    "aspect": 2.935,
+    "aspect": 3.035,
     "tone": "dark"
   },
   "logos/www.njuit.edu.cn.svg": {
@@ -445,6 +457,10 @@
   },
   "logos/www.sdu.edu.cn.svg": {
     "aspect": 3.224,
+    "tone": "light"
+  },
+  "logos/www.sdufe.edu.cn.png": {
+    "aspect": 4.449,
     "tone": "light"
   },
   "logos/www.sdut.edu.cn.png": {
@@ -544,7 +560,7 @@
     "tone": "dark"
   },
   "logos/www.wnu.edu.cn.png": {
-    "aspect": 4.688,
+    "aspect": 4.565,
     "tone": "dark"
   },
   "logos/www.wust.edu.cn.png": {
