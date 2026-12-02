@@ -16,7 +16,7 @@
     "tone": "light"
   },
   "logos/hbcet.hpu.edu.cn.png": {
-    "aspect": 7.529,
+    "aspect": 3.325,
     "tone": "light"
   },
   "logos/home.lut.edu.cn.svg": {
@@ -71,10 +71,6 @@
     "aspect": 1.0,
     "tone": "light"
   },
-  "logos/www.bjmu.edu.cn.svg": {
-    "aspect": null,
-    "tone": "dark"
-  },
   "logos/www.bjtu.edu.cn.png": {
     "aspect": 3.738,
     "tone": "light"
@@ -111,6 +107,10 @@
     "aspect": 3.653,
     "tone": "light"
   },
+  "logos/www.cjlu.edu.cn.png": {
+    "aspect": 3.337,
+    "tone": "light"
+  },
   "logos/www.cqu.edu.cn.png": {
     "aspect": 3.183,
     "tone": "dark"
@@ -143,10 +143,6 @@
     "aspect": 5.958,
     "tone": "light"
   },
-  "logos/www.czit.edu.cn.png": {
-    "aspect": 5.818,
-    "tone": "light"
-  },
   "logos/www.dgut.edu.cn.png": {
     "aspect": 4.371,
     "tone": "dark"
@@ -176,8 +172,8 @@
     "tone": "light"
   },
   "logos/www.fafu.edu.cn.png": {
-    "aspect": 4.738,
-    "tone": "dark"
+    "aspect": 4.534,
+    "tone": "light"
   },
   "logos/www.fjmu.edu.cn.png": {
     "aspect": 4.793,
@@ -286,10 +282,6 @@
   "logos/www.hrbust.edu.cn.png": {
     "aspect": 5.267,
     "tone": "light"
-  },
-  "logos/www.huznu.edu.cn.png": {
-    "aspect": 4.776,
-    "tone": "dark"
   },
   "logos/www.imust.edu.cn.png": {
     "aspect": 3.321,
@@ -483,14 +475,6 @@
     "aspect": 4.657,
     "tone": "light"
   },
-  "logos/www.sit.edu.cn.png": {
-    "aspect": 4.948,
-    "tone": "light"
-  },
-  "logos/www.sustech.edu.cn.png": {
-    "aspect": 3.791,
-    "tone": "light"
-  },
   "logos/www.sut.edu.cn.png": {
     "aspect": 4.106,
     "tone": "dark"
@@ -520,7 +504,7 @@
     "tone": "dark"
   },
   "logos/www.tcu.edu.cn.png": {
-    "aspect": 5.128,
+    "aspect": 5.0,
     "tone": "light"
   },
   "logos/www.tju.edu.cn.png": {
@@ -556,7 +540,7 @@
     "tone": "dark"
   },
   "logos/www.wnu.edu.cn.png": {
-    "aspect": 4.688,
+    "aspect": 4.565,
     "tone": "dark"
   },
   "logos/www.wust.edu.cn.png": {
@@ -599,9 +583,9 @@
     "aspect": 3.655,
     "tone": "dark"
   },
-  "logos/www.ybmh.edu.cn.png": {
-    "aspect": 5.548,
-    "tone": "light"
+  "logos/www.xzu.edu.cn.png": {
+    "aspect": 1.012,
+    "tone": "dark"
   },
   "logos/www.ynu.edu.cn.png": {
     "aspect": 3.256,
