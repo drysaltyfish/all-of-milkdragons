@@ -16,15 +16,11 @@
     "tone": "light"
   },
   "logos/hbcet.hpu.edu.cn.png": {
-    "aspect": 7.529,
+    "aspect": 3.325,
     "tone": "light"
   },
   "logos/home.lut.edu.cn.svg": {
     "aspect": 1.0,
-    "tone": "dark"
-  },
-  "logos/m.bilibili.com.png": {
-    "aspect": 2.222,
     "tone": "dark"
   },
   "logos/mob.xjtu.edu.cn.png": {
@@ -156,8 +152,8 @@
     "tone": "dark"
   },
   "logos/www.dhu.edu.cn.png": {
-    "aspect": 1.0,
-    "tone": "dark"
+    "aspect": 3.338,
+    "tone": "light"
   },
   "logos/www.djtu.edu.cn.png": {
     "aspect": 4.456,
@@ -360,7 +356,7 @@
     "tone": "light"
   },
   "logos/www.nchu.edu.cn.png": {
-    "aspect": 4.066,
+    "aspect": 4.067,
     "tone": "light"
   },
   "logos/www.ncut.edu.cn.png": {
