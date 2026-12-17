@@ -16,7 +16,7 @@
     "tone": "light"
   },
   "logos/hbcet.hpu.edu.cn.png": {
-    "aspect": 3.325,
+    "aspect": 7.529,
     "tone": "light"
   },
   "logos/home.lut.edu.cn.svg": {
@@ -83,12 +83,12 @@
     "aspect": 3.943,
     "tone": "light"
   },
-  "logos/www.cafuc.edu.cn.png": {
-    "aspect": 4.558,
+  "logos/www.bupt.edu.cn.png": {
+    "aspect": 3.712,
     "tone": "light"
   },
-  "logos/www.cau.edu.cn.png": {
-    "aspect": 3.232,
+  "logos/www.cafuc.edu.cn.png": {
+    "aspect": 4.558,
     "tone": "light"
   },
   "logos/www.ccnu.edu.cn.png": {
@@ -311,9 +311,9 @@
     "aspect": 0.859,
     "tone": "light"
   },
-  "logos/www.jlu.edu.cn.png": {
-    "aspect": 3.583,
-    "tone": "light"
+  "logos/www.jlu.edu.cn.jpg": {
+    "aspect": 3.174,
+    "tone": "dark"
   },
   "logos/www.jnu.edu.cn.svg": {
     "aspect": 3.117,
@@ -356,7 +356,7 @@
     "tone": "light"
   },
   "logos/www.nchu.edu.cn.png": {
-    "aspect": 4.066,
+    "aspect": 4.067,
     "tone": "light"
   },
   "logos/www.ncut.edu.cn.png": {
@@ -376,7 +376,7 @@
     "tone": "light"
   },
   "logos/www.neuq.edu.cn.png": {
-    "aspect": 5.338,
+    "aspect": 5.375,
     "tone": "light"
   },
   "logos/www.neusoft.edu.cn.png": {
@@ -467,10 +467,6 @@
     "aspect": 7.048,
     "tone": "light"
   },
-  "logos/www.shzu.edu.cn.svg": {
-    "aspect": 3.674,
-    "tone": "light"
-  },
   "logos/www.sicau.edu.cn.png": {
     "aspect": 5.081,
     "tone": "dark"
@@ -481,10 +477,6 @@
   },
   "logos/www.sit.edu.cn.png": {
     "aspect": 4.948,
-    "tone": "light"
-  },
-  "logos/www.sjzgsxy.com.png": {
-    "aspect": 1.0,
     "tone": "light"
   },
   "logos/www.suet.edu.cn.jpg": {
@@ -520,7 +512,7 @@
     "tone": "dark"
   },
   "logos/www.tcu.edu.cn.png": {
-    "aspect": 5.128,
+    "aspect": 5.0,
     "tone": "light"
   },
   "logos/www.tju.edu.cn.png": {
@@ -532,8 +524,8 @@
     "tone": "light"
   },
   "logos/www.tongji.edu.cn.png": {
-    "aspect": 1.0,
-    "tone": "dark"
+    "aspect": 3.0,
+    "tone": "light"
   },
   "logos/www.tyut.edu.cn.png": {
     "aspect": 3.831,
@@ -564,7 +556,7 @@
     "tone": "light"
   },
   "logos/www.wzu.edu.cn.png": {
-    "aspect": 3.825,
+    "aspect": 3.85,
     "tone": "light"
   },
   "logos/www.xatu.edu.cn.png": {
