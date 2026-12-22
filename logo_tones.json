@@ -16,8 +16,12 @@
     "tone": "light"
   },
   "logos/hbcet.hpu.edu.cn.png": {
-    "aspect": 3.325,
+    "aspect": 7.529,
     "tone": "light"
+  },
+  "logos/home.lut.edu.cn.svg": {
+    "aspect": 1.0,
+    "tone": "dark"
   },
   "logos/m.bilibili.com.png": {
     "aspect": 2.222,
@@ -79,6 +83,10 @@
     "aspect": 3.943,
     "tone": "light"
   },
+  "logos/www.bupt.edu.cn.png": {
+    "aspect": 3.712,
+    "tone": "light"
+  },
   "logos/www.cafuc.edu.cn.png": {
     "aspect": 4.558,
     "tone": "light"
@@ -93,10 +101,6 @@
   },
   "logos/www.ccut.edu.cn.png": {
     "aspect": 4.818,
-    "tone": "light"
-  },
-  "logos/www.cdu.edu.cn.png": {
-    "aspect": 3.653,
     "tone": "light"
   },
   "logos/www.cmu.edu.cn.png": {
@@ -144,8 +148,8 @@
     "tone": "dark"
   },
   "logos/www.dhu.edu.cn.png": {
-    "aspect": 1.0,
-    "tone": "dark"
+    "aspect": 3.338,
+    "tone": "light"
   },
   "logos/www.djtu.edu.cn.png": {
     "aspect": 4.456,
@@ -168,8 +172,8 @@
     "tone": "light"
   },
   "logos/www.fafu.edu.cn.png": {
-    "aspect": 4.534,
-    "tone": "light"
+    "aspect": 4.738,
+    "tone": "dark"
   },
   "logos/www.fjmu.edu.cn.png": {
     "aspect": 4.793,
@@ -275,10 +279,6 @@
     "aspect": 5.267,
     "tone": "light"
   },
-  "logos/www.huznu.edu.cn.png": {
-    "aspect": 4.776,
-    "tone": "dark"
-  },
   "logos/www.imust.edu.cn.png": {
     "aspect": 3.321,
     "tone": "light"
@@ -344,7 +344,7 @@
     "tone": "light"
   },
   "logos/www.nchu.edu.cn.png": {
-    "aspect": 4.066,
+    "aspect": 4.067,
     "tone": "light"
   },
   "logos/www.ncut.edu.cn.png": {
@@ -380,7 +380,7 @@
     "tone": "light"
   },
   "logos/www.njtech.edu.cn.png": {
-    "aspect": 3.035,
+    "aspect": 2.935,
     "tone": "dark"
   },
   "logos/www.njuit.edu.cn.svg": {
@@ -416,7 +416,7 @@
     "tone": "light"
   },
   "logos/www.qhit.edu.cn.png": {
-    "aspect": 4.301,
+    "aspect": 4.202,
     "tone": "light"
   },
   "logos/www.qhu.edu.cn.png": {
@@ -426,10 +426,6 @@
   "logos/www.qust.edu.cn.png": {
     "aspect": 3.326,
     "tone": "dark"
-  },
-  "logos/www.sasu.edu.cn.png": {
-    "aspect": 4.754,
-    "tone": "light"
   },
   "logos/www.scnu.edu.cn.png": {
     "aspect": 3.517,
@@ -479,6 +475,10 @@
     "aspect": 4.948,
     "tone": "light"
   },
+  "logos/www.suet.edu.cn.jpg": {
+    "aspect": 1.775,
+    "tone": "dark"
+  },
   "logos/www.sut.edu.cn.png": {
     "aspect": 4.106,
     "tone": "dark"
@@ -519,9 +519,9 @@
     "aspect": 4.444,
     "tone": "light"
   },
-  "logos/www.tongji.edu.cn.png": {
-    "aspect": 3.0,
-    "tone": "light"
+  "logos/www.tongji.edu.cn.svg": {
+    "aspect": 4.129,
+    "tone": "dark"
   },
   "logos/www.tyut.edu.cn.png": {
     "aspect": 3.831,
