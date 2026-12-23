@@ -16,7 +16,7 @@
     "tone": "light"
   },
   "logos/hbcet.hpu.edu.cn.png": {
-    "aspect": 7.529,
+    "aspect": 3.325,
     "tone": "light"
   },
   "logos/home.lut.edu.cn.svg": {
@@ -91,16 +91,16 @@
     "aspect": 4.558,
     "tone": "light"
   },
-  "logos/www.cau.edu.cn.png": {
-    "aspect": 3.232,
-    "tone": "light"
-  },
   "logos/www.ccnu.edu.cn.png": {
     "aspect": 3.753,
     "tone": "light"
   },
   "logos/www.ccut.edu.cn.png": {
     "aspect": 4.818,
+    "tone": "light"
+  },
+  "logos/www.cdu.edu.cn.png": {
+    "aspect": 3.653,
     "tone": "light"
   },
   "logos/www.cmu.edu.cn.png": {
@@ -148,8 +148,8 @@
     "tone": "dark"
   },
   "logos/www.dhu.edu.cn.png": {
-    "aspect": 3.338,
-    "tone": "light"
+    "aspect": 1.0,
+    "tone": "dark"
   },
   "logos/www.djtu.edu.cn.png": {
     "aspect": 4.456,
@@ -172,8 +172,8 @@
     "tone": "light"
   },
   "logos/www.fafu.edu.cn.png": {
-    "aspect": 4.738,
-    "tone": "dark"
+    "aspect": 4.534,
+    "tone": "light"
   },
   "logos/www.fjmu.edu.cn.png": {
     "aspect": 4.793,
@@ -279,6 +279,10 @@
     "aspect": 5.267,
     "tone": "light"
   },
+  "logos/www.huznu.edu.cn.png": {
+    "aspect": 4.776,
+    "tone": "dark"
+  },
   "logos/www.imust.edu.cn.png": {
     "aspect": 3.321,
     "tone": "light"
@@ -328,7 +332,7 @@
     "tone": "light"
   },
   "logos/www.lzjtu.edu.cn.png": {
-    "aspect": 3.983,
+    "aspect": 4.018,
     "tone": "light"
   },
   "logos/www.nankai.edu.cn.png": {
@@ -344,7 +348,7 @@
     "tone": "light"
   },
   "logos/www.nchu.edu.cn.png": {
-    "aspect": 4.067,
+    "aspect": 4.066,
     "tone": "light"
   },
   "logos/www.ncut.edu.cn.png": {
@@ -364,7 +368,7 @@
     "tone": "light"
   },
   "logos/www.neuq.edu.cn.png": {
-    "aspect": 5.375,
+    "aspect": 5.338,
     "tone": "light"
   },
   "logos/www.neusoft.edu.cn.png": {
@@ -427,6 +431,10 @@
     "aspect": 3.326,
     "tone": "dark"
   },
+  "logos/www.sasu.edu.cn.png": {
+    "aspect": 4.754,
+    "tone": "light"
+  },
   "logos/www.scnu.edu.cn.png": {
     "aspect": 3.517,
     "tone": "light"
@@ -441,10 +449,6 @@
   },
   "logos/www.sdu.edu.cn.svg": {
     "aspect": 3.224,
-    "tone": "light"
-  },
-  "logos/www.sdufe.edu.cn.png": {
-    "aspect": 4.449,
     "tone": "light"
   },
   "logos/www.sdut.edu.cn.png": {
