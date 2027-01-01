@@ -23,6 +23,10 @@
     "aspect": 1.0,
     "tone": "dark"
   },
+  "logos/m.bilibili.com.png": {
+    "aspect": 2.222,
+    "tone": "dark"
+  },
   "logos/mob.xjtu.edu.cn.png": {
     "aspect": 3.867,
     "tone": "light"
@@ -180,7 +184,7 @@
     "tone": "light"
   },
   "logos/www.fjmu.edu.cn.png": {
-    "aspect": 4.793,
+    "aspect": 4.466,
     "tone": "dark"
   },
   "logos/www.fjsmu.edu.cn.png": {
@@ -268,11 +272,11 @@
     "tone": "light"
   },
   "logos/www.hljucm.net.png": {
-    "aspect": 6.095,
-    "tone": "light"
+    "aspect": 6.187,
+    "tone": "dark"
   },
   "logos/www.hnu.edu.cn.png": {
-    "aspect": 3.206,
+    "aspect": 3.256,
     "tone": "light"
   },
   "logos/www.hnust.edu.cn.svg": {
@@ -372,7 +376,7 @@
     "tone": "light"
   },
   "logos/www.neuq.edu.cn.png": {
-    "aspect": 5.338,
+    "aspect": 5.375,
     "tone": "light"
   },
   "logos/www.neusoft.edu.cn.png": {
@@ -384,7 +388,7 @@
     "tone": "light"
   },
   "logos/www.njtech.edu.cn.png": {
-    "aspect": 2.935,
+    "aspect": 3.035,
     "tone": "dark"
   },
   "logos/www.njuit.edu.cn.svg": {
@@ -394,6 +398,10 @@
   "logos/www.njupt.edu.cn.png": {
     "aspect": 3.935,
     "tone": "light"
+  },
+  "logos/www.nottingham.edu.cn.jpg": {
+    "aspect": 2.719,
+    "tone": "dark"
   },
   "logos/www.nsu.edu.cn.png": {
     "aspect": 4.394,
@@ -443,6 +451,10 @@
     "aspect": 3.224,
     "tone": "light"
   },
+  "logos/www.sdufe.edu.cn.png": {
+    "aspect": 4.449,
+    "tone": "light"
+  },
   "logos/www.sdut.edu.cn.png": {
     "aspect": 4.4,
     "tone": "light"
@@ -471,8 +483,8 @@
     "aspect": 4.948,
     "tone": "light"
   },
-  "logos/www.suet.edu.cn.jpg": {
-    "aspect": 1.775,
+  "logos/www.suet.edu.cn.png": {
+    "aspect": 2.369,
     "tone": "dark"
   },
   "logos/www.sut.edu.cn.png": {
@@ -579,10 +591,6 @@
     "aspect": 2.95,
     "tone": "light"
   },
-  "logos/www.xza.edu.cn.png": {
-    "aspect": 3.655,
-    "tone": "dark"
-  },
   "logos/www.xzu.edu.cn.png": {
     "aspect": 1.012,
     "tone": "dark"
@@ -615,8 +623,8 @@
     "aspect": 3.778,
     "tone": "light"
   },
-  "logos/www.zzuli.edu.cn.png": {
-    "aspect": 5.077,
+  "logos/www.zzuli.edu.cn.svg": {
+    "aspect": 5.652,
     "tone": "light"
   },
   "logos/www2.stu.edu.cn.jpg": {
